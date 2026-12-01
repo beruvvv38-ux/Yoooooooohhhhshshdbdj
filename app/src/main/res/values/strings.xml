@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">GRBL Plotter</string>
+    <string name="cd_abort">Emergency Stop Abort</string>
+    <string name="cd_refresh_usb">Refresh USB Devices</string>
+    <string name="cd_clear_console">Clear Terminal Console</string>
+    <string name="cd_send_command">Send G-code Command</string>
+    <string name="cd_jog_home">Home Plotter</string>
+    <string name="cd_pen_up">Pen Up</string>
+    <string name="cd_pen_down">Pen Down</string>
+    <string name="cd_pick_file">Open G-code File</string>
+    <string name="cd_stream_play">Start Streaming</string>
+    <string name="cd_stream_pause">Pause Streaming</string>
+    <string name="cd_stream_stop">Stop Streaming</string>
+</resources>

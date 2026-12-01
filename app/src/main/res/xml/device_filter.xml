@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Arduino Uno / Mega / Nano / Leonardo / Due (Official & Clones) -->
+    <usb-device vendor-id="9025" /> <!-- 0x2341 Arduino SA -->
+    <usb-device vendor-id="10755" /> <!-- 0x2A03 Arduino.org -->
+    <usb-device vendor-id="5824" /> <!-- 0x16C0 Van Ooijen Technische Informatica -->
+
+    <!-- QinHeng Electronics CH340 / CH341 (Common Arduino Clone / CNC Shields) -->
+    <usb-device vendor-id="6790" /> <!-- 0x1A86 -->
+
+    <!-- FTDI FT232R / FT2232 / FT231X -->
+    <usb-device vendor-id="1027" /> <!-- 0x0403 -->
+
+    <!-- Silicon Labs CP210x (ESP32 / CNC Boards) -->
+    <usb-device vendor-id="4292" /> <!-- 0x10C4 -->
+
+    <!-- Prolific PL2303 -->
+    <usb-device vendor-id="1659" /> <!-- 0x067B -->
+
+    <!-- Generic USB CDC-ACM Serial Devices -->
+    <usb-device class="2" />
+</resources>

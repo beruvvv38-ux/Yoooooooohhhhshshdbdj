@@ -1,0 +1,6 @@
+{
+  "name": "GRBL Plotter",
+  "description": "Universal G-code Sender for DIY GRBL USB OTG plotters with jogging, pen servo control, file streaming, and serial terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
